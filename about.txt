@@ -1,0 +1,7 @@
+This is my first GitHub project.
+
+In this practical, I am performing:
+1. Commit
+2. Push
+3. Pull
+4. Merge
