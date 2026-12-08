@@ -5,3 +5,4 @@ In this practical, I am performing:
 2. Push
 3. Pull
 4. Merge
+I am learning how to work with Git branches.
